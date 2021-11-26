@@ -6,7 +6,7 @@ https://invcrackin.github.io/IP/Project_Laba1/index.html
 https://invcrackin.github.io/IP/before_29/index.html
 
 # Laba 37 Kalashnikov V.A. Горячие вареники
-https://invcrackin.github.io/IP/before_37//index.html
+https://invcrackin.github.io/IP/before_37/index.html
 
-# Laba 37 Kalashnikov V.A. Горячие вареники
-https://invcrackin.github.io/IP/before_39//index.html
+# Laba 39 Kalashnikov V.A. Горячие вареники
+https://invcrackin.github.io/IP/before_39/index.html
